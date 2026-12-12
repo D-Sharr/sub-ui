@@ -1,0 +1,16 @@
+{
+  "name": "h2-xray",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "hono": "^4.12.2",
+    "vercel": "^59.11.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.4.0"
+  }
+}
